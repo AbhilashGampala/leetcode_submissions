@@ -34,6 +34,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0304-range-sum-query-2d-immutable](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0304-range-sum-query-2d-immutable) |
 | [0930-binary-subarrays-with-sum](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0930-binary-subarrays-with-sum) |
 | [1352-product-of-the-last-k-numbers](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1352-product-of-the-last-k-numbers) |
 | [2485-find-the-pivot-integer](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/2485-find-the-pivot-integer) |
@@ -53,6 +54,7 @@
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0304-range-sum-query-2d-immutable](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0304-range-sum-query-2d-immutable) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0636-exclusive-time-of-functions](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0636-exclusive-time-of-functions) |
 | [0645-set-mismatch](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0645-set-mismatch) |
@@ -123,6 +125,7 @@
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0232-implement-queue-using-stacks) |
+| [0304-range-sum-query-2d-immutable](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0304-range-sum-query-2d-immutable) |
 | [1352-product-of-the-last-k-numbers](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1352-product-of-the-last-k-numbers) |
 ## Heap (Priority Queue)
 |  |
@@ -184,4 +187,8 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1201-ugly-number-iii) |
+## Matrix
+|  |
+| ------- |
+| [0304-range-sum-query-2d-immutable](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0304-range-sum-query-2d-immutable) |
 <!---LeetCode Topics End-->
