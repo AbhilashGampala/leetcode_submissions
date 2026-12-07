@@ -35,6 +35,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0209-minimum-size-subarray-sum) |
 | [0304-range-sum-query-2d-immutable](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0304-range-sum-query-2d-immutable) |
 | [0930-binary-subarrays-with-sum](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0930-binary-subarrays-with-sum) |
 | [1314-matrix-block-sum](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1314-matrix-block-sum) |
@@ -56,6 +57,7 @@
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0209-minimum-size-subarray-sum](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0209-minimum-size-subarray-sum) |
 | [0304-range-sum-query-2d-immutable](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0304-range-sum-query-2d-immutable) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0636-exclusive-time-of-functions](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0636-exclusive-time-of-functions) |
@@ -122,6 +124,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0209-minimum-size-subarray-sum) |
 | [1201-ugly-number-iii](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Design
@@ -155,6 +158,7 @@
 ## Sliding Window
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0209-minimum-size-subarray-sum) |
 | [0930-binary-subarrays-with-sum](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0930-binary-subarrays-with-sum) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Enumeration
