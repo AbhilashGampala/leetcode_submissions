@@ -58,6 +58,7 @@
 ## Array
 |  |
 | ------- |
+| [0059-spiral-matrix-ii](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0059-spiral-matrix-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0209-minimum-size-subarray-sum](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0209-minimum-size-subarray-sum) |
 | [0304-range-sum-query-2d-immutable](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0304-range-sum-query-2d-immutable) |
@@ -121,6 +122,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0059-spiral-matrix-ii](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0059-spiral-matrix-ii) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [3360-stone-removal-game](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3360-stone-removal-game) |
@@ -208,6 +210,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0059-spiral-matrix-ii](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0059-spiral-matrix-ii) |
 | [0304-range-sum-query-2d-immutable](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0304-range-sum-query-2d-immutable) |
 | [1314-matrix-block-sum](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1314-matrix-block-sum) |
 ## Linked List
