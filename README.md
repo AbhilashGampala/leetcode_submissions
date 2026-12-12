@@ -209,6 +209,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0025-reverse-nodes-in-k-group](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0025-reverse-nodes-in-k-group) |
 | [0061-rotate-list](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0061-rotate-list) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 ## Doubly-Linked List
@@ -219,4 +220,8 @@
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/2301-match-substring-after-replacement) |
+## Recursion
+|  |
+| ------- |
+| [0025-reverse-nodes-in-k-group](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0025-reverse-nodes-in-k-group) |
 <!---LeetCode Topics End-->
