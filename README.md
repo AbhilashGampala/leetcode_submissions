@@ -31,6 +31,7 @@
 | [2485-find-the-pivot-integer](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/2485-find-the-pivot-integer) |
 | [3360-stone-removal-game](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Prefix Sum
 |  |
@@ -79,6 +80,7 @@
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -89,6 +91,7 @@
 | [0645-set-mismatch](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Counting Sort
 |  |
 | ------- |
@@ -153,6 +156,7 @@
 ## Greedy
 |  |
 | ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## String
 |  |
