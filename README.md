@@ -163,6 +163,7 @@
 ## String
 |  |
 | ------- |
+| [1844-replace-all-digits-with-characters](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2301-match-substring-after-replacement](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/2301-match-substring-after-replacement) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
