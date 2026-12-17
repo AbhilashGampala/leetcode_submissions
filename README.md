@@ -82,6 +82,7 @@
 | [3331-find-subtree-sizes-after-changes](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -234,4 +235,8 @@
 |  |
 | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0025-reverse-nodes-in-k-group) |
+## Dynamic Programming
+|  |
+| ------- |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 <!---LeetCode Topics End-->
