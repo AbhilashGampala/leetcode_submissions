@@ -11,11 +11,13 @@
 | ------- |
 | [0112-path-sum](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0112-path-sum) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [1971-find-if-path-exists-in-graph](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1971-find-if-path-exists-in-graph) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0112-path-sum) |
+| [1971-find-if-path-exists-in-graph](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
 | ------- |
@@ -239,4 +241,12 @@
 |  |
 | ------- |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+## Union-Find
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1971-find-if-path-exists-in-graph) |
+## Graph Theory
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
