@@ -79,6 +79,7 @@
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2301-match-substring-after-replacement](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/2301-match-substring-after-replacement) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -136,6 +137,7 @@
 | ------- |
 | [0061-rotate-list](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0061-rotate-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -169,6 +171,7 @@
 | ------- |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2301-match-substring-after-replacement](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/2301-match-substring-after-replacement) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
