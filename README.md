@@ -30,6 +30,7 @@
 | [1015-smallest-integer-divisible-by-k](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1201-ugly-number-iii](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1352-product-of-the-last-k-numbers) |
+| [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [2485-find-the-pivot-integer](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/2485-find-the-pivot-integer) |
 | [3360-stone-removal-game](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -44,6 +45,7 @@
 | [1310-xor-queries-of-a-subarray](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1310-xor-queries-of-a-subarray) |
 | [1314-matrix-block-sum](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1314-matrix-block-sum) |
 | [1352-product-of-the-last-k-numbers](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1352-product-of-the-last-k-numbers) |
+| [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [2485-find-the-pivot-integer](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/2485-find-the-pivot-integer) |
 ## Hash Table
 |  |
@@ -52,6 +54,7 @@
 | [0930-binary-subarrays-with-sum](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0930-binary-subarrays-with-sum) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [2301-match-substring-after-replacement](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/2301-match-substring-after-replacement) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Pigeonhole Principle
@@ -78,6 +81,7 @@
 | [1354-construct-target-array-with-multiple-sums](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1354-construct-target-array-with-multiple-sums) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
@@ -94,6 +98,7 @@
 | ------- |
 | [0645-set-mismatch](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0645-set-mismatch) |
 | [1310-xor-queries-of-a-subarray](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1310-xor-queries-of-a-subarray) |
+| [1442-count-triplets-that-can-form-two-arrays-of-equal-xor](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1442-count-triplets-that-can-form-two-arrays-of-equal-xor) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/2433-find-the-original-array-of-prefix-xor) |
 ## Sorting
 |  |
