@@ -51,6 +51,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0138-copy-list-with-random-pointer](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0138-copy-list-with-random-pointer) |
 | [0645-set-mismatch](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0645-set-mismatch) |
 | [0930-binary-subarrays-with-sum](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0930-binary-subarrays-with-sum) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1015-smallest-integer-divisible-by-k) |
@@ -240,6 +241,7 @@
 | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0025-reverse-nodes-in-k-group) |
 | [0061-rotate-list](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0061-rotate-list) |
+| [0138-copy-list-with-random-pointer](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0138-copy-list-with-random-pointer) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 ## Doubly-Linked List
 |  |
