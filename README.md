@@ -166,6 +166,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0023-merge-k-sorted-lists) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [1046-last-stone-weight](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1046-last-stone-weight) |
 | [1354-construct-target-array-with-multiple-sums](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1354-construct-target-array-with-multiple-sums) |
@@ -239,6 +240,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0023-merge-k-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0025-reverse-nodes-in-k-group) |
 | [0061-rotate-list](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0061-rotate-list) |
 | [0138-copy-list-with-random-pointer](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0138-copy-list-with-random-pointer) |
@@ -267,4 +269,16 @@
 |  |
 | ------- |
 | [1971-find-if-path-exists-in-graph](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1971-find-if-path-exists-in-graph) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0023-merge-k-sorted-lists) |
+## Merge Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0023-merge-k-sorted-lists) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
