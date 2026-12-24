@@ -28,6 +28,7 @@
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0263-ugly-number](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0263-ugly-number) |
+| [0319-bulb-switcher](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0319-bulb-switcher) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1201-ugly-number-iii](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1352-product-of-the-last-k-numbers) |
@@ -281,4 +282,8 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0023-merge-k-sorted-lists) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
