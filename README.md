@@ -244,6 +244,7 @@
 | [0023-merge-k-sorted-lists](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0023-merge-k-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0025-reverse-nodes-in-k-group) |
 | [0061-rotate-list](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0061-rotate-list) |
+| [0092-reverse-linked-list-ii](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0092-reverse-linked-list-ii) |
 | [0138-copy-list-with-random-pointer](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0138-copy-list-with-random-pointer) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 ## Doubly-Linked List
