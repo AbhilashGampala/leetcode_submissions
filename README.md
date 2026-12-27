@@ -38,6 +38,7 @@
 | [3411-maximum-subarray-with-equal-products](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3894-traffic-signal-color](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -150,6 +151,7 @@
 | [3360-stone-removal-game](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -196,6 +198,7 @@
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
