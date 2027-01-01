@@ -167,6 +167,7 @@
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Design
@@ -306,4 +307,8 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0215-kth-largest-element-in-an-array) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
