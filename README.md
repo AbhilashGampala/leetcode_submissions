@@ -71,6 +71,7 @@
 ## Array
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0031-next-permutation) |
 | [0059-spiral-matrix-ii](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0059-spiral-matrix-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0152-maximum-product-subarray) |
@@ -162,6 +163,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0031-next-permutation) |
 | [0061-rotate-list](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0061-rotate-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
