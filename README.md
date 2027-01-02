@@ -73,6 +73,7 @@
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0059-spiral-matrix-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0152-maximum-product-subarray](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0152-maximum-product-subarray) |
 | [0209-minimum-size-subarray-sum](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0304-range-sum-query-2d-immutable](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0304-range-sum-query-2d-immutable) |
@@ -279,6 +280,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0152-maximum-product-subarray](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/0152-maximum-product-subarray) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/AbhilashGampala/leetcode_submissions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Union-Find
 |  |
